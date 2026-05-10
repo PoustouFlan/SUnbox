@@ -36,10 +36,10 @@ def table_to_ansi(table):
     return result
 
 def table_to_png(table):
-    red    = (255, 0, 0),
-    green  = (0, 255, 0),
-    green2 = (22, 222, 22),
-    yellow = (255, 255, 0),
+    red    = (255, 0, 0)
+    green  = (0, 255, 0)
+    green2 = (22, 222, 22)
+    yellow = (255, 255, 0)
 
     #upper = max(max(line) for line in table[1:])
     upper = table[0][0]
